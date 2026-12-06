@@ -39,5 +39,5 @@ date,sens,trains_prevus_observes,arrivees_constatees,retards_5min,retards_15min,
 2026-12-04,Villefranche → Part-Dieu,20,4,1,0,0,16,1.2,75.0
 2026-12-05,Part-Dieu → Villefranche,9,8,1,0,0,1,0.6,87.5
 2026-12-05,Villefranche → Part-Dieu,8,1,0,0,0,7,0.0,100.0
-2026-12-06,Part-Dieu → Villefranche,10,0,0,0,0,10,,
-2026-12-06,Villefranche → Part-Dieu,10,0,0,0,0,10,,
+2026-12-06,Part-Dieu → Villefranche,10,1,0,0,0,9,0.0,100.0
+2026-12-06,Villefranche → Part-Dieu,10,1,0,0,0,9,0.0,100.0
