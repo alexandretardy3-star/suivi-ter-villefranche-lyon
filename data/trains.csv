@@ -712,7 +712,7 @@ date,sens,numero,depart_prevu,arrivee_prevue,depart_reel_ou_estime,arrivee_reell
 2026-12-06,Villefranche → Part-Dieu,17779,22:21,22:44,22:26,22:49,5.0,estimé / en circulation,non,2026-12-06T22:44:24.003546+01:00,"Données SNCF (ODbL), via Train Nomade"
 2026-12-06,Villefranche → Part-Dieu,17823,08:20,08:44,08:20,08:44,0.0,arrivé (passage constaté),oui,2026-12-06T08:53:39.174485+01:00,"Données SNCF (ODbL), via Train Nomade"
 2026-12-06,Villefranche → Part-Dieu,886019,17:20,17:44,17:20,17:44,0.0,estimé / en circulation,non,2026-12-06T17:41:28.234109+01:00,"Données SNCF (ODbL), via Train Nomade"
-2026-12-07,Part-Dieu → Villefranche,17752,05:16,05:39,,,,prévu,non,2026-12-07T01:04:00.847129+01:00,"Données SNCF (ODbL), via Train Nomade"
+2026-12-07,Part-Dieu → Villefranche,17752,05:16,05:39,05:16,05:39,0.0,estimé / en circulation,non,2026-12-07T04:37:34.195009+01:00,"Données SNCF (ODbL), via Train Nomade"
 2026-12-07,Part-Dieu → Villefranche,17754,07:16,07:39,,,,prévu,non,2026-12-07T01:04:00.847129+01:00,"Données SNCF (ODbL), via Train Nomade"
 2026-12-07,Part-Dieu → Villefranche,17756,09:16,09:38,,,,prévu,non,2026-12-07T01:04:00.847129+01:00,"Données SNCF (ODbL), via Train Nomade"
 2026-12-07,Part-Dieu → Villefranche,17758,11:16,11:38,,,,prévu,non,2026-12-07T01:04:00.847129+01:00,"Données SNCF (ODbL), via Train Nomade"
